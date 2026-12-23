@@ -2831,7 +2831,7 @@ dependencies = [
 
 [[package]]
 name = "zentinel-agent-sdk"
-version = "0.4.1"
+version = "0.3.0"
 dependencies = [
  "anyhow",
  "async-trait",
