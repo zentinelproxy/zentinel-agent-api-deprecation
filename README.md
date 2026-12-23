@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://zentinelproxy.io">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/banner/zentinel-agent-api-deprecation-banner-on-dark.svg">
-      <img alt="Zentinel API deprecation agent" src="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/banner/zentinel-agent-api-deprecation-banner-on-light.svg" height="64">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/readme/zentinel-agent-api-deprecation-dark.webp">
+      <img alt="Zentinel API deprecation agent: Retires old endpoints with due notice." src="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/readme/zentinel-agent-api-deprecation-light.webp">
     </picture>
   </a>
 </p>
