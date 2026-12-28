@@ -42,7 +42,7 @@ regex = "1"
 clap = { version = "4", features = ["derive"] }
 
 # Metrics
-prometheus = "0.13"
+prometheus = "0.14"
 
 # Glob pattern matching for paths
 globset = "0.4"
